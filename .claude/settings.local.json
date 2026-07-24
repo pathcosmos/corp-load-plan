@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(deep-research)",
+      "Workflow(deep-research)",
+      "WebSearch",
+      "WebFetch(domain:stratechery.com)",
+      "WebFetch(domain:www.hbs.edu)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "WebFetch(domain:www.technical-direct.com)",
+      "WebFetch(domain:www.spark.money)",
+      "WebFetch(domain:quoteinvestigator.com)",
+      "WebFetch(domain:gwern.net)",
+      "WebFetch(domain:www.cncf.io)",
+      "WebFetch(domain:www.joelonsoftware.com)",
+      "WebFetch(domain:aws.amazon.com)",
+      "WebFetch(domain:www.twilio.com)",
+      "WebFetch(domain:pne.people.si.umich.edu)",
+      "WebFetch(domain:www.salesforceben.com)",
+      "WebFetch(domain:www.forrester.com)",
+      "WebFetch(domain:digiday.com)",
+      "WebFetch(domain:pages.awscloud.com)",
+      "WebFetch(domain:www.salesforce.com)",
+      "Bash(curl *)",
+      "Bash(shasum -a 256 /Volumes/EXDATA/dysnt/corp-load-plan/story.html)",
+      "Bash(python3 -)",
+      "WebFetch(domain:www.dkis.co.kr)",
+      "WebFetch(domain:www.dongkuksnc.co.kr)",
+      "WebFetch(domain:www.dkref.co.kr)",
+      "WebFetch(domain:www.dkdongshin.co.kr)",
+      "WebFetch(domain:www.dksteeltec.com)",
+      "WebFetch(domain:namu.wiki)",
+      "Bash(shasum *)",
+      "Bash(sort -t' ' -k3 -n -u)",
+      "Bash(awk *)",
+      "Bash(echo \"exit:$?\")",
+      "Bash(echo \"grep-exit:$?\")"
+    ]
+  }
+}

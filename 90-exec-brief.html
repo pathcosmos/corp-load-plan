@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 전환 사업 전략 브리프 — 성과가 나는 도입을 팝니다</title>
+<style>
+  :root {
+    --paper: #FFFFFF;
+    --panel: #F3F5F7;
+    --ink: #1E242B;
+    --muted: #5A6472;
+    --line: #DCE1E6;
+    --steel: #1E6AA8;
+    --steel-soft: #EAF1F8;
+    --copper: #B4642A;
+    --copper-soft: #F8F0E8;
+    --chart-steel: #1E6AA8;
+    --chart-copper: #B4642A;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #14181D;
+      --panel: #1C232B;
+      --ink: #E7EAED;
+      --muted: #9AA5B1;
+      --line: #2C353F;
+      --steel: #5E9BD3;
+      --steel-soft: #1D2C3B;
+      --copper: #CE8752;
+      --copper-soft: #2E2318;
+      --chart-steel: #4E8FD0;
+      --chart-copper: #C67735;
+    }
+  }
+  :root[data-theme="light"] {
+    --paper: #FFFFFF; --panel: #F3F5F7; --ink: #1E242B; --muted: #5A6472;
+    --line: #DCE1E6; --steel: #1E6AA8; --steel-soft: #EAF1F8;
+    --copper: #B4642A; --copper-soft: #F8F0E8;
+    --chart-steel: #1E6AA8; --chart-copper: #B4642A;
+  }
+  :root[data-theme="dark"] {
+    --paper: #14181D; --panel: #1C232B; --ink: #E7EAED; --muted: #9AA5B1;
+    --line: #2C353F; --steel: #5E9BD3; --steel-soft: #1D2C3B;
+    --copper: #CE8752; --copper-soft: #2E2318;
+    --chart-steel: #4E8FD0; --chart-copper: #C67735;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo",
+                 "Noto Sans KR", "Malgun Gothic", -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.72;
+    word-break: keep-all;
+  }
+  .page { max-width: 880px; margin: 0 auto; padding: 56px 32px 80px; }
+
+  a { color: var(--steel); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  a:focus-visible, [tabindex]:focus-visible {
+    outline: 2px solid var(--steel); outline-offset: 2px; border-radius: 2px;
+  }
+  sup { font-size: 0.68em; line-height: 0; }
+  sup a { color: var(--muted); }
+  strong { font-weight: 700; }
+
+  /* ── document header ─────────────────────────── */
+  .doc-head { border-bottom: 2px solid var(--ink); padding-bottom: 28px; }
+  .doc-meta {
+    display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline;
+    font-size: 12.5px; letter-spacing: 0.08em; color: var(--muted);
+  }
+  .doc-meta .tag { color: var(--steel); font-weight: 700; }
+  .doc-meta .confidential { color: var(--copper); font-weight: 700; }
+  h1 {
+    margin: 18px 0 10px;
+    font-size: clamp(26px, 4.6vw, 38px);
+    line-height: 1.28; font-weight: 800; letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  .subtitle { margin: 0; color: var(--muted); font-size: 15.5px; }
+
+  /* ── summary ─────────────────────────────────── */
+  .summary { margin-top: 36px; }
+  .summary p.lead {
+    margin: 0 0 14px; padding-left: 18px;
+    border-left: 3px solid var(--steel);
+    font-size: 17.5px; line-height: 1.75;
+  }
+  .oneliners { margin-top: 26px; display: grid; gap: 10px; }
+  .oneliner {
+    display: grid; grid-template-columns: 92px 1fr; gap: 14px;
+    background: var(--panel); border-radius: 6px; padding: 13px 18px;
+    align-items: baseline;
+  }
+  .oneliner b { font-size: 13px; letter-spacing: 0.1em; color: var(--steel); font-weight: 800; }
+  .oneliner.ask b { color: var(--copper); }
+  .oneliner span { font-size: 15.5px; }
+
+  /* ── sections ────────────────────────────────── */
+  section { margin-top: 64px; }
+  h2 {
+    font-size: 22px; font-weight: 800; letter-spacing: -0.01em;
+    margin: 0 0 6px; line-height: 1.4; text-wrap: balance;
+  }
+  h2 .no {
+    color: var(--steel); font-variant-numeric: tabular-nums; margin-right: 10px;
+  }
+  .headline { font-size: 16.5px; font-weight: 700; margin: 14px 0 20px; }
+  p { margin: 0 0 16px; }
+  .footnote-refs { color: var(--muted); }
+
+  /* ── stat tiles ──────────────────────────────── */
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 26px 0 8px; }
+  .tile {
+    background: var(--panel); border-radius: 8px; padding: 22px 20px 18px;
+    border-top: 3px solid var(--steel);
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .tile .num {
+    font-family: Georgia, "Times New Roman", "Apple Myungjo", serif;
+    font-size: 46px; line-height: 1.05; font-weight: 700;
+    font-variant-numeric: tabular-nums; letter-spacing: -0.02em;
+  }
+  .tile .num small { font-size: 0.5em; font-weight: 600; }
+  .tile .label { font-size: 14.5px; font-weight: 700; }
+  .tile .support { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+  /* ── proportion bar figure ───────────────────── */
+  figure.bars { margin: 26px 0 6px; background: var(--panel); border-radius: 8px; padding: 20px 22px 16px; }
+  figure.bars figcaption { font-size: 14px; font-weight: 700; margin-bottom: 14px; }
+  .barrow { display: grid; grid-template-columns: 130px 1fr 56px; gap: 12px; align-items: center; margin-bottom: 10px; }
+  .barrow .blabel { font-size: 13.5px; color: var(--muted); }
+  .btrack { background: none; }
+  .bfill { height: 14px; border-radius: 0 4px 4px 0; }
+  .bfill.steel  { background: var(--chart-steel); }
+  .bfill.copper { background: var(--chart-copper); }
+  .bval { font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
+  figure.bars .note { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
+
+  /* ── numbered assets list ────────────────────── */
+  ol.assets { margin: 20px 0 0; padding: 0; list-style: none; counter-reset: asset; display: grid; gap: 18px; }
+  ol.assets li { counter-increment: asset; position: relative; padding-left: 44px; }
+  ol.assets li::before {
+    content: counter(asset);
+    position: absolute; left: 0; top: 2px;
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--steel-soft); color: var(--steel);
+    font-weight: 800; font-size: 14px;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  /* ── product flow diagram ────────────────────── */
+  .flow { display: grid; grid-template-columns: 1fr 28px 1fr 28px 1fr; gap: 8px; align-items: stretch; margin: 26px 0 10px; }
+  .flow .step {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+    padding: 16px 16px 14px;
+  }
+  .flow .step .stage { font-size: 12px; letter-spacing: 0.1em; color: var(--steel); font-weight: 800; }
+  .flow .step h3 { margin: 6px 0 6px; font-size: 16px; font-weight: 800; }
+  .flow .step p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.6; }
+  .flow .arrow { display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 18px; }
+  .flow-base {
+    margin: 0 0 8px; border: 1px dashed var(--steel); border-radius: 8px;
+    background: var(--steel-soft); padding: 14px 18px; font-size: 14px;
+  }
+  .flow-base b { color: var(--steel); }
+
+  /* ── tables ──────────────────────────────────── */
+  .table-wrap { overflow-x: auto; margin: 22px 0 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; line-height: 1.6; }
+  th {
+    text-align: left; font-size: 12.5px; letter-spacing: 0.06em;
+    color: var(--muted); font-weight: 700;
+    border-bottom: 2px solid var(--ink); padding: 8px 12px 8px 0;
+  }
+  td { border-bottom: 1px solid var(--line); padding: 11px 12px 11px 0; vertical-align: top; }
+  td.num, th.num { font-variant-numeric: tabular-nums; }
+  table .key { font-weight: 700; white-space: nowrap; }
+
+  .chip {
+    display: inline-block; font-size: 11.5px; font-weight: 700;
+    color: var(--copper); border: 1px solid var(--copper);
+    border-radius: 999px; padding: 1px 9px; margin-left: 6px;
+    letter-spacing: 0.06em; vertical-align: 2px;
+  }
+
+  /* ── decision box ────────────────────────────── */
+  .decision {
+    margin-top: 26px; border: 1.5px solid var(--copper); border-radius: 10px;
+    overflow: hidden;
+  }
+  .decision .dhead {
+    background: var(--copper-soft); color: var(--copper);
+    font-weight: 800; font-size: 14px; letter-spacing: 0.06em;
+    padding: 12px 20px;
+  }
+  .decision .table-wrap { margin: 0; }
+  .decision table { font-size: 14px; }
+  .decision td, .decision th { padding-left: 20px; padding-right: 20px; }
+  .decision th { border-bottom-color: var(--copper); }
+  .decision tr:last-child td { border-bottom: none; }
+
+  /* ── Q&A ─────────────────────────────────────── */
+  dl.qa { margin: 22px 0 0; display: grid; gap: 20px; }
+  dl.qa dt { font-weight: 800; font-size: 15.5px; }
+  dl.qa dt::before { content: "Q."; color: var(--steel); margin-right: 8px; }
+  dl.qa dd { margin: 6px 0 0; padding-left: 26px; color: var(--ink); font-size: 15px; }
+
+  /* ── references ──────────────────────────────── */
+  .refs { margin-top: 70px; border-top: 2px solid var(--ink); padding-top: 22px; }
+  .refs h2 { font-size: 17px; }
+  .refs .caveat { font-size: 13px; color: var(--muted); }
+  .refs ol { margin: 16px 0 0; padding-left: 22px; font-size: 12.5px; color: var(--muted); line-height: 1.9; }
+  .refs a { overflow-wrap: anywhere; }
+
+  footer.colophon {
+    margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line);
+    font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 24px;
+  }
+
+  /* ── responsive ──────────────────────────────── */
+  @media (max-width: 720px) {
+    .page { padding: 36px 20px 60px; }
+    .tiles { grid-template-columns: 1fr; }
+    .flow { grid-template-columns: 1fr; }
+    .flow .arrow { transform: rotate(90deg); height: 20px; }
+    .oneliner { grid-template-columns: 1fr; gap: 4px; }
+    .barrow { grid-template-columns: 96px 1fr 48px; }
+  }
+
+  /* ── print ───────────────────────────────────── */
+  @media print {
+    :root {
+      --paper: #FFFFFF; --panel: #F4F5F6; --ink: #111; --muted: #444;
+      --line: #CCC; --steel: #1E5E96; --steel-soft: #EDF2F7;
+      --copper: #9C5520; --copper-soft: #F6EFE7;
+    }
+    body { font-size: 12px; }
+    .page { max-width: none; padding: 0; }
+    section { margin-top: 34px; break-inside: auto; }
+    .tiles, .flow, .decision, figure.bars, .table-wrap { break-inside: avoid; }
+    h2 { break-after: avoid; }
+    a { color: inherit; }
+    @page { margin: 18mm 16mm; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="doc-head">
+    <div class="doc-meta">
+      <span class="tag">사내 전략 브리프 · STAGE 2</span>
+      <span>2026-07-19</span>
+      <span>v0.4 초안</span>
+      <span class="confidential">사내 한정</span>
+    </div>
+    <h1>AI 시대, 우리는 "성과가 나는 도입"을 팝니다</h1>
+    <p class="subtitle">중견 제조 고객 대상 AI 전환 사업의 포지셔닝 제안 — 경영진 보고용</p>
+  </header>
+
+  <div class="summary">
+    <p class="lead">AI 시대의 병목은 모델이 아니라 <strong>도입</strong>입니다 — 모델 회사들조차 지금 '배치 역량'을 별도 회사로 만들어 팔고 있습니다.</p>
+    <p class="lead">우리는 중견 제조 고객의 기간 시스템을 우리 손으로 깔았고, 대표님·이사님들이 쌓아 온 신뢰 위에 서 있습니다 — 이것이 어떤 솔루션보다 강한 자산입니다.</p>
+    <p class="lead">그래서 <strong>AI 솔루션이라는 방향은 그대로 가되, 순서를 시장에 맞추자</strong>는 제안입니다: 노하우를 앞세워 동반 구축을 팔고, 그 과정에서 쌓이는 자산으로 우리만의 솔루션을 만들어 갑니다.</p>
+
+    <div class="oneliners">
+      <div class="oneliner">
+        <b>제안 한 줄</b>
+        <span>진단 → 동반 구축 → 운영 구독의 3단 상품으로, 신뢰가 두터운 기존 고객부터 진입한다.</span>
+      </div>
+      <div class="oneliner ask">
+        <b>요청 한 줄</b>
+        <span>다음 분기 파일럿 1건(전담 2~3명 겸임, 정부 재원 매개)과 §6의 결정 3건을 승인해 주시기 바랍니다.</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="s1">
+    <h2><span class="no">1.</span>시장이 말해주는 세 개의 숫자</h2>
+    <p class="headline">좋은 솔루션이 팔리는 시장은 지금 만들어지는 중입니다 — 그 문을 여는 것이 "성과가 나는 도입"입니다.</p>
+
+    <div class="tiles">
+      <div class="tile">
+        <div class="num">80<small>%</small></div>
+        <div class="label">AI 수주에서 컨설팅이 차지하는 비중</div>
+        <div class="support">IBM 생성형 AI 누적 수주 125억 달러 중 약 80%가 소프트웨어가 아닌 컨설팅 계약.<sup><a href="#ref1">1</a></sup> AI 수익의 무게중심은 제품이 아니라 구현 역량에 있다.</div>
+      </div>
+      <div class="tile">
+        <div class="num">2<small>배</small></div>
+        <div class="label">외부 구매·도입이 자체 구축을 이기는 폭</div>
+        <div class="support">단, 성공한 구매는 범용 제품이 아니라 도메인을 아는 파트너의 깊은 커스터마이즈였다 — 범용 도구는 밀려났다.<sup><a href="#ref2">2</a></sup></div>
+      </div>
+      <div class="tile">
+        <div class="num">4.2<small>%</small></div>
+        <div class="label">중소 제조기업의 AI 활용률</div>
+        <div class="support">대한상의 2025(제조 504개사). 별도 조사(중기중앙회 2024)도 94.7% 미도입, 그중 80.7%는 "필요 없다".<sup><a href="#ref4">4</a></sup> 자발 구매는 아직 이르다 — 실수요는 정부 재원과 도입 실적이 앞서 만든다.</div>
+      </div>
+    </div>
+
+    <figure class="bars">
+      <figcaption>기업 AI 도입 성공률 — 외부 구매·도입 vs 자체 구축 (MIT, 2025)</figcaption>
+      <div class="barrow">
+        <span class="blabel">외부 구매·도입</span>
+        <div class="btrack"><div class="bfill steel" style="width: 67%"></div></div>
+        <span class="bval">67%</span>
+      </div>
+      <div class="barrow">
+        <span class="blabel">자체 구축</span>
+        <div class="btrack"><div class="bfill copper" style="width: 33%"></div></div>
+        <span class="bval">33%</span>
+      </div>
+      <div class="note">파일럿의 88%가 생산 단계에 도달하지 못한다는 IDC 조사도 같은 방향을 가리킨다.<sup><a href="#ref3">3</a></sup> MIT 수치는 비동료심사 자료(방법론 논란 존재) — 복수 조사의 방향 일치가 판단 근거다.</div>
+    </figure>
+  </section>
+
+  <section id="s2">
+    <h2><span class="no">2.</span>모델 회사들의 선택 — 그들이 남겨둔 자리</h2>
+    <p><strong>2026년 상반기, Anthropic·OpenAI·AWS가 일제히 한 일이 있습니다. '도입시켜 주는 일' 자체를 사업으로 만든 것입니다.</strong> OpenAI는 배치 전문 회사(기업가치 약 100억 달러)를 분사했고, Anthropic은 15억 달러 규모 기업용 AI 서비스 합작사를 세웠으며, AWS는 10억 달러로 현장 파견 엔지니어(FDE) 조직을 신설했습니다. 업계 FDE 채용 공고는 9개월 만에 800% 이상 늘었습니다.<sup><a href="#ref8">8</a></sup> <strong>모델 회사들이 돈으로 증명한 병목이 곧 상품입니다.</strong></p>
+    <p>그들이 업종별 완성 솔루션이 아니라 범용 블록(모델·API·도구)에 주력하는 이유도 같은 맥락입니다 — 범용 블록은 모든 업종 수요를 동시에 흡수하고(Claude Code는 출시 9개월 만에 연환산 25억 달러<sup><a href="#ref6">6</a></sup>), <strong>같은 성능 기준</strong> 모델 가격은 2년 만에 수백분의 1로 떨어지기 때문에(GPT-3.5급 280분의 1<sup><a href="#ref7">7</a></sup>) 특정 시점의 기술에 가치를 고정하면 침식당하기 때문입니다.</p>
+    <p>그리고 그들의 배치 조직과 파트너망(딜로이트·액센츄어)은 <strong>글로벌 대기업까지만 닿습니다.</strong> 한국 중견 제조업의 현장 — 폐쇄망, 한국어 문서, 오너 중심 의사결정, 우리가 깔아 둔 MES — 은 그 손이 닿지 않는 자리입니다.</p>
+  </section>
+
+  <section id="s2b">
+    <h2><span class="no">3.</span>시장은 이미 가격으로 말하고 있습니다 — 2026년 상반기</h2>
+    <p class="headline">올해 상반기 자본시장은 "무엇을 파는 회사인가"를 기준으로 소프트웨어·서비스 기업의 가치를 다시 매겼습니다.</p>
+    <p>1월 말~2월 초 6거래일 만에 글로벌 소프트웨어·서비스주 시가총액 약 1조 달러가 증발했습니다("사스포칼립스").<sup><a href="#ref18">18</a></sup> 조정의 실체는 실적 붕괴가 아니라 <strong>미래 가치의 할인</strong>이었습니다.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th style="width: 20%;">사례</th><th style="width: 42%;">2026년 상반기에 벌어진 일</th><th>시장의 판정</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="key">세일즈포스</td>
+            <td class="num">분기 사상 최대 실적·가이던스 상향에도 역대 고점(2024년 12월) 대비 -54%, 선행 PER 12배<sup><a href="#ref19">19</a></sup></td>
+            <td>실적이 좋아도 미래 성장 서사가 철회되면 할인당한다</td>
+          </tr>
+          <tr>
+            <td class="key">액센츄어</td>
+            <td class="num">가이던스 소폭 하향에 하루 -18%, 2017년 이래 최저 주가<sup><a href="#ref20">20</a></sup></td>
+            <td>세계 1위 IT 서비스도 예외가 아니다</td>
+          </tr>
+          <tr>
+            <td class="key">EPAM·Globant</td>
+            <td class="num">시간과금 커스텀 개발사, 1년 새 -47%·-62%<sup><a href="#ref20">20</a></sup></td>
+            <td><strong>공수 판매 모델의 미래가 가장 크게 할인됐다</strong></td>
+          </tr>
+          <tr>
+            <td class="key">Chegg</td>
+            <td class="num">시총 2021년 대비 약 -98%<sup><a href="#ref21">21</a></sup></td>
+            <td>AI 직접 대체의 극단 사례</td>
+          </tr>
+          <tr>
+            <td class="key">Cursor·Sierra</td>
+            <td class="num">연환산 매출 30~40억 달러(출시 3년차)·성과 과금으로 기업가치 150억 달러대<sup><a href="#ref22">22</a></sup></td>
+            <td>빠진 가치는 분기 단위 속도로 새 진입자가 흡수한다</td>
+          </tr>
+          <tr>
+            <td class="key">한글과컴퓨터·웹케시</td>
+            <td class="num">하락 방향은 확인되나 정확한 하락폭·시점은 재확인 필요<sup><a href="#ref23">23</a></sup></td>
+            <td>국내 패키지 SW도 같은 소진 패턴</td>
+          </tr>
+          <tr>
+            <td class="key">현대오토에버·LG CNS</td>
+            <td class="num">IT서비스 시총 1위 등극 · 삼성SDS 영업익 첫 추월(AI·클라우드가 매출 58%)<sup><a href="#ref23">23</a></sup></td>
+            <td><strong>같은 업종도 'AI 전환 수혜자'로 서면 리레이팅된다</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>여기에 우리 카테고리에 대한 공식 전망이 나왔습니다: Gartner는 2030년까지 기업 애플리케이션 소프트웨어 지출의 약 20%, <strong>최대 2,340억 달러가 에이전틱 AI에 의한 재배분 위험에 노출</strong>됐다고 발표했습니다(ERP·SCM이 이 범주에 속합니다).<sup><a href="#ref24">24</a></sup> 고객사들이 쓰는 소프트웨어의 미래가 흔들린다는 뜻이며, 동시에 <strong>그 전환을 대행할 파트너 수요</strong>가 생긴다는 뜻입니다.</p>
+    <p>단, 대체 속도는 서사보다 느립니다 — M365 Copilot 유료 전환은 4.4%에 그치고, CIO 조사에서 AI 예산의 9할 이상은 기존 SaaS 잠식이 아닌 신규 편성이며, 2026년 소프트웨어 총지출은 오히려 +14.7% 성장 전망입니다.<sup><a href="#ref25">25</a></sup> <strong>파이는 사라지는 것이 아니라 재배분되는 중이고, 지금은 재편 초입에 자리를 잡을 수 있는 창구입니다.</strong></p>
+    <p class="headline">시장은 '공수·판매형'의 미래를 할인하고 'AI 전환 동반·구독형'에 프리미엄을 주고 있습니다 — 이 브리프의 제안이 바로 그 이동입니다.</p>
+  </section>
+
+  <section id="s3">
+    <h2><span class="no">4.</span>우리가 이미 가진 것</h2>
+    <ol class="assets">
+      <li>
+        <strong>신뢰 관계.</strong> 이 시장의 구매는 제품 비교가 아니라 신뢰로 결정됩니다. 글로벌 IT 서비스사 인포시스는 매출의 83~98%가 기존 고객 반복 구매라고 여러 해에 걸쳐 공시해 왔고(최근 분기는 상단에 가까움 — SEC 20-F<sup><a href="#ref9">9</a></sup>), 액센츄어의 생성형 AI 프로젝트도 2건 중 1건이 데이터 현대화 작업까지 함께 견인합니다(프로젝트 내 교차판매 효과 — 신규 계약 견인 효과가 직접 입증된 것은 아닙니다).<sup><a href="#ref10">10</a></sup> 국내 실증연구는 중견 제조의 도입 결정에서 <strong>CEO 의지가 유의미한 요인</strong>이라고 결론지었으며(해당 연구는 중소기업 대상이고 "신뢰"는 직접 다룬 변수가 아니어서 그 부분은 근거 보강이 필요합니다),<sup><a href="#ref11">11</a></sup> 정부 스마트공장 사업조차 "공급기업 영업력으로 성사되는" 구조였다는 것이 전문가 좌담에서 확인됐습니다.<sup><a href="#ref12">12</a></sup> <strong>대표님·이사님들이 쌓아 온 관계가 이 전략의 1번 자산이자 판매 채널입니다.</strong>
+      </li>
+      <li>
+        <strong>깔아 놓은 시스템.</strong> 전국 스마트공장 3만여 개의 76.8%가 기초단계(2021년 말 기준 통계)이며, 정부 정책은 이들의 고도화·AI 전환에 재원을 싣고 있습니다.<sup><a href="#ref13">13</a></sup> AI는 MES·ERP 데이터 위에서만 성과가 납니다. <strong>그 시스템을 우리가 구축했고, 그 데이터 구조를 우리가 압니다</strong> — 신규 진입자가 살 수 없는 출발선입니다.
+      </li>
+      <li>
+        <strong>수행 이력.</strong> 이미 해 본 일들입니다: 주조 설비 예지보전(PdM), 제조 물성·품질 검사 AI 제안, OCR·문서 AI, 제조 AI 구축 방법론 문서 세트. 파일럿에 필요한 것은 새 역량 확보가 아니라 기존 수행 인력과 산출물의 <strong>정리·전환</strong>입니다.
+      </li>
+      <li>
+        <strong>조직의 연속성.</strong> AI로 1인 개발사 창업이 급증했지만(미국 신규 스타트업의 36%가 솔로 파운더), 수익 분포의 중간값은 사실상 0(출시 1년차 구독 앱 중위 월 $50~72)이고, 검증된 '1인 유니콘'은 없으며, 성공 사례는 B2C에 집중됩니다 — <strong>기업 기간계 B2B에서 검증된 1인 성공 사례는 없습니다.</strong><sup><a href="#ref26">26</a></sup> 오히려 매각 시장은 1인 의존(bus factor)을 가격으로 할인합니다.<sup><a href="#ref27">27</a></sup> 기간 시스템을 맡기는 고객에게 연속성과 책임 구조를 갖춘 조직은 그 자체로 자산이며, 우리가 파는 것의 일부입니다.
+      </li>
+    </ol>
+  </section>
+
+  <section id="s4">
+    <h2><span class="no">5.</span>제안 — 솔루션 전략을 이렇게 발전시키겠습니다</h2>
+    <p>방향은 운영진 전략 그대로입니다: <strong>우리만의 AI 상품을 갖는다.</strong> 바꾸는 것은 순서 하나입니다 — 제품을 먼저 만들어 파는 순서가 아니라, <strong>팔면서 제품이 만들어지는 순서</strong>입니다.</p>
+
+    <div class="flow">
+      <div class="step">
+        <div class="stage">1단</div>
+        <h3>진단</h3>
+        <p>고정가 소액. 고객 공장에서 ROI 나는 과제 1~2개를 골라 준다.</p>
+      </div>
+      <div class="arrow">→</div>
+      <div class="step">
+        <div class="stage">2단</div>
+        <h3>동반 구축</h3>
+        <p>정부 재원 매개. 우리 엔지니어가 현장에서 함께 만든다.</p>
+      </div>
+      <div class="arrow">→</div>
+      <div class="step">
+        <div class="stage">3단</div>
+        <h3>운영 구독</h3>
+        <p>월 과금·재학습 포함. 모델은 계속 관리해야 성과가 유지된다 = 반복 매출.</p>
+      </div>
+    </div>
+    <div class="flow-base"><b>자산화 규율</b> — 수행마다 연동 모듈·검증 데이터·구축 플레이북·제안서 템플릿처럼 다음 프로젝트에 재사용할 자산을 회사 소유로 남긴다 → 쌓이면 그것이 우리 솔루션이 된다.</div>
+
+    <p style="margin-top: 22px;">이 순서가 유리한 근거 세 가지:</p>
+    <ol class="assets">
+      <li><strong>정부 지원의 공식 형태가 이 모양입니다</strong> — 중기부 '스마트제조혁신 3.0'은 SaaS 구독형 + 전문가 사전·사후 컨설팅 결합을 지원 방식으로 명시했고,<sup><a href="#ref14">14</a></sup> 2026년 중기부 AI 예산 약 7,992억 원, 제조AI 트랙은 기업당 최대 5억 원·지원율 50%입니다.<sup><a href="#ref5">5</a></sup></li>
+      <li><strong>검증된 국내 성공 모델이 이 모양입니다</strong> — 삼성 상생형 스마트공장은 솔루션 패키지가 아니라 전문가 상주 멘토 방식으로 누적 약 3,000개사를 지원해 만족도 90%대를 기록했습니다(재확인 결과 원래 알던 수치보다 실제로는 더 높습니다).<sup><a href="#ref15">15</a></sup></li>
+      <li><strong>이 경로로 제품을 만든 선례가 있습니다</strong> — Palantir는 현장 파견 엔지니어(FDE)가 전체 인력의 절반을 차지할 만큼 핵심적이며, 이 현장 경험이 제품(Foundry)으로 흡수됐다는 것이 업계에 널리 알려져 있습니다.<sup><a href="#ref16">16</a></sup></li>
+    </ol>
+
+    <h3 style="margin: 30px 0 0; font-size: 16.5px;">단위 경제성 <span class="chip">가안</span></h3>
+    <p style="margin-top: 6px; font-size: 14px; color: var(--muted);">파일럿의 1차 목적이 이 가정의 검증입니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th style="width: 17%;">단계</th><th style="width: 36%;">가격 구조 (가안)</th><th>비고</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="key">진단</td>
+            <td class="num">2~4주 · 고정가 1~3천만 원</td>
+            <td>ROI 확실한 과제만 선별하는 필터 역할</td>
+          </tr>
+          <tr>
+            <td class="key">동반 구축</td>
+            <td class="num">과제당 1~2억 원 규모로 설계</td>
+            <td>정부 50% 매칭 시 <strong>고객 부담 5천만~1억 원</strong> — 고객 투자 의향 구간(1억 이하 68.9%<sup><a href="#ref4">4</a></sup>)에 정확히 맞춘다. 최대 5억은 상한일 뿐</td>
+          </tr>
+          <tr>
+            <td class="key">운영 구독</td>
+            <td class="num">설비·공정 단위 월 과금</td>
+            <td>해외 예지보전 상용 서비스는 자산당 월 $50~200.<sup><a href="#ref17">17</a></sup> 구독료는 유지보수요율 협상과 분리되도록 다운타임·불량률 등 성과 지표에 연동 설계</td>
+          </tr>
+          <tr>
+            <td class="key">3년 시나리오<br>(보수)</td>
+            <td class="num">계정 5곳 × 구독 연 3~6천만 원<br>≈ <strong>연 반복매출 2~3억 원</strong> + 구축 매출 별도</td>
+            <td>숫자는 가정 — 파일럿 1건이 이 가정을 검증한다</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s5">
+    <h2><span class="no">6.</span>첫 스텝 — 다음 분기에 하는 세 가지</h2>
+    <ol class="assets">
+      <li>
+        <strong>파일럿 1건 성사.</strong> 기존 고객 중 후보 2~3곳 롱리스트를 별첨으로 보고드리며, <strong>최종 선정과 첫 미팅 주선은 대표님·이사님께 요청드립니다.</strong> 이 전략의 첫 관문은 기술이 아니라 관계이고, 그 관계는 저희가 아니라 두 분이 갖고 계십니다. 과제는 예지보전 또는 품질 검사, 재원은 2026년 제조AI 트랙·AI 바우처. <strong>고객 관계는 하방 통제됩니다</strong> — 정부 재원으로 고객 현금 부담을 최소화하고, 진단 단계에서 ROI 확실한 과제만 선별하며, 중단 조건이 발동해도 고객에게는 진단 산출물이 남는 설계입니다.
+      </li>
+      <li>
+        <strong>실적 포트폴리오 정리 + 내부 AI 도구 도입.</strong> 수행 이력을 영업 자료화하고, 우리 개발 조직부터 코딩 에이전트를 도입합니다. <strong>우리가 파는 것을 우리가 살아야</strong> 고객 앞에서 말이 섭니다 (비용·구독 계획: 사내 검토 문서 기준 1인당 월 20~30만 원 수준, 대상 인원은 결정 사항).
+      </li>
+      <li>
+        <strong>자산화 규율 제도화.</strong> "재사용 자산을 남겼는가"를 프로젝트 완료 조건에 넣습니다. 국내 SI 제품화 실패 전례의 공통 원인은 규율 부재였고, 우리는 그것을 완료 조건으로 강제합니다. 실행 장치 세 가지: ① 자산 백로그 소유 임원 지정 ② 수행 공수의 10%를 자산화 작업으로 견적에 선반영 ③ '차기 수행에서 재사용된 자산 수'를 분기 보고 항목으로 — 2분기 연속 0이면 궤도를 수정합니다.
+      </li>
+    </ol>
+
+    <div class="decision">
+      <div class="dhead">요청드리는 결정 — 가안 수치는 확정 협의 대상</div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th style="width: 8%;">#</th><th style="width: 26%;">결정</th><th>내용</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="num">1</td>
+              <td class="key">파일럿 추진 승인</td>
+              <td>전담 2~3명(기존 PdM·OCR 수행 경험자 겸임) × 3~4개월, 정부 과제 응모 포함. 중단 기준: 진단에서 ROI 과제 미발견 시 구축 미진행</td>
+            </tr>
+            <tr>
+              <td class="num">2</td>
+              <td class="key">파일럿 계정 선정·주선</td>
+              <td>별첨 롱리스트에서 대표님·이사님이 선정, 첫 미팅 주선</td>
+            </tr>
+            <tr>
+              <td class="num">3</td>
+              <td class="key">내부 도구·자산화 규율 승인</td>
+              <td>코딩 에이전트 구독(월 20~30만 원 × 대상 인원), 자산 백로그 소유 임원 지정, 견적 공수 10% 선반영 원칙</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="s6">
+    <h2><span class="no">7.</span>예상 반론과 답변</h2>
+    <dl class="qa">
+      <div>
+        <dt>"서비스는 사람 장사라 안 커진다"</dt>
+        <dd>맞습니다. 그래서 §6-3의 자산화 실행 장치(소유 임원·공수 선반영·재사용 지표)를 함께 승인받으려는 것입니다. 시간과금형 상장사들의 디레이팅(§3)이 보여주듯, 자산화 없는 공수 확장은 시장이 이미 미래를 할인한 모델입니다. 재사용 지표가 실패를 2분기 안에 드러냅니다.</dd>
+      </div>
+      <div>
+        <dt>"정부사업은 마진이 안 남는다"</dt>
+        <dd>정부 재원은 수익원이 아니라 <strong>진입 매개</strong>입니다. 수익은 구축 이후 운영 구독(재학습 포함)에서 나오며, 정부 지원 방식 자체가 구독+컨설팅 결합 형태를 명시하고 있습니다.<sup><a href="#ref14">14</a></sup></dd>
+      </div>
+      <div>
+        <dt>"대형 SI·솔루션 스타트업이 이미 있지 않나"</dt>
+        <dd>대형사의 전장은 대기업·플랫폼입니다. 정부 공급기업 풀에서 우리의 차별점은 등록 솔루션이 아니라 <strong>우리가 깐 MES와 그 데이터 구조</strong>라는 출발선입니다(76.8% 기초단계 고도화 구간, 2021년 말 기준<sup><a href="#ref13">13</a></sup>) — 신규 진입자가 살 수 없는 자산입니다.</dd>
+      </div>
+      <div>
+        <dt>"모델 회사가 이 계층까지 내려오면?"</dt>
+        <dd>현재 그들의 조직·파트너망은 글로벌 대기업 대상입니다. 다만 그들의 버티컬 패키지 출시 동향까지 포함해 분기마다 점검하며, 한국어 도메인·폐쇄망·현장 관계라는 방어선을 전제로 합니다.</dd>
+      </div>
+      <div>
+        <dt>"AI가 우리 개발 공수를 대체하면?"</dt>
+        <dd>코딩 에이전트의 공수 침식은 실제 진행 중입니다. 이 전략 자체가 그 답입니다: 공수 판매에서 문제 정의·정착 판매로 무게중심을 옮기는 것입니다.</dd>
+      </div>
+      <div>
+        <dt>"1인 개발자·초소형 팀이 우리 일을 대체하지 않나?"</dt>
+        <dd>분포가 답합니다. 창업은 늘었지만 1년차 구독 앱의 중위 매출은 월 $50~72이고, 성공은 B2C에 집중되며, 기업 기간계에서 검증된 1인 성공 사례는 없습니다.<sup><a href="#ref26">26</a></sup> 고객이 기간 시스템을 1인에게 맡기지 않는 이유 — 연속성·책임 — 가 곧 우리의 판매 논거입니다(§4-4). 단 '소수 정예+AI'의 생산성 신호는 진짜입니다(8명이 6개월 만에 8,000만 달러에 매각된 Base44). 그래서 내부 도구 도입(§6-2)으로 그 생산성을 우리의 조직 신뢰와 결합하자는 것입니다.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="refs">
+    <h2>참고 자료</h2>
+    <p class="caveat">확인일 2026-07-19. MIT 보고서(2배·95%)는 비동료심사 자료로 방법론 논란이 있으나 IDC 등 복수 독립 조사가 같은 방향을 가리키며, 벤더 매출 수치는 자기보고 기반입니다 — 방향 판단의 근거로 쓰되 개별 수치는 재확인 대상입니다. 상세 근거와 반대 증거를 포함한 전체 분석은 Stage 1 문서(01~05) 참조.</p>
+    <ol>
+      <li id="ref1"><a href="https://newsroom.ibm.com/2026-01-28-IBM-RELEASES-FOURTH-QUARTER-RESULTS">newsroom.ibm.com — IBM Q4 2025 Results</a></li>
+      <li id="ref2"><a href="https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/">fortune.com — MIT NANDA 보고서</a> · <a href="https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf">원문 PDF</a></li>
+      <li id="ref3"><a href="https://www.cio.com/article/3850763/88-of-ai-pilots-fail-to-reach-production-but-thats-not-all-on-it.html">cio.com — IDC: 88% of AI pilots fail to reach production</a></li>
+      <li id="ref4"><a href="https://www.etnews.com/20251118000219">etnews — 대한상의 2025 제조 AI 실태</a> · <a href="https://www.hankookilbo.com/News/Read/A2024110413130004697">한국일보 — 중기중앙회 2024</a> · <a href="https://www.etnews.com/20251224000231">etnews — 투자 의향</a></li>
+      <li id="ref5"><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148957419">korea.kr — 2026 중기부 AI 예산</a> · <a href="https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000115994">bizinfo — 제조AI특화 스마트공장 트랙</a></li>
+      <li id="ref6"><a href="https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation">anthropic.com — Series G 발표</a></li>
+      <li id="ref7"><a href="https://hai.stanford.edu/ai-index/2025-ai-index-report">hai.stanford.edu — AI Index 2025</a></li>
+      <li id="ref8"><a href="https://openai.com/index/openai-launches-the-deployment-company/">openai.com — The Deployment Company</a> · <a href="https://www.anthropic.com/news/enterprise-ai-services-company">anthropic.com — 기업용 AI 서비스 합작사</a> · <a href="https://www.cnbc.com/2026/06/30/aws-amazon-ai-forward-deployed-engineers.html">cnbc.com — AWS FDE 조직</a> · <a href="https://thenewstack.io/forward-deployed-engineers-ai/">thenewstack.io — FDE 채용 급증</a></li>
+      <li id="ref9"><a href="https://www.sec.gov/Archives/edgar/data/0001067491/000106749110000017/form20f.htm">sec.gov — Infosys 20-F</a> (FY2008~2014 공시 범위 — 최신 연도로 교체 예정. 연도별 반복구매율은 83~98% 범위)</li>
+      <li id="ref10"><a href="https://www.ciodive.com/news/accenture-generative-ai-revenue-skills-training-data-modernization/761161/">ciodive.com — Accenture GenAI 후속 수주</a></li>
+      <li id="ref11"><a href="https://www.koreascience.kr/article/JAKO202222458450830.page?lang=ko">koreascience.kr — 중소제조 AI 도입 결정요인 실증연구</a></li>
+      <li id="ref12"><a href="https://eiec.kdi.re.kr/publish/reviewView.do?idx=82&amp;fcode=000020003600002&amp;ridx=7&amp;pp=20&amp;pg=1">eiec.kdi.re.kr — 스마트공장 보급사업 평가</a></li>
+      <li id="ref13"><a href="https://www.kita.net/board/totalTradeNews/totalTradeNewsDetail.do?no=72811&amp;siteId=1">kita.net — 스마트공장 기초단계 76.8%</a> (2023-01 보도, 2021년 말 기준 — 갱신치 확보 시 교체 필요)</li>
+      <li id="ref14"><a href="https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&amp;bcIdx=1062738&amp;parentSeq=1062738">mss.go.kr — AI 기반 스마트제조혁신 3.0</a></li>
+      <li id="ref15"><a href="https://www.mt.co.kr/future/2025/11/12/2025111208464158704">mt.co.kr — 삼성 상생형 스마트공장 10년</a></li>
+      <li id="ref16"><a href="https://zdnet.co.kr/view/?no=20251104164059">zdnet.co.kr — Palantir FDE 모델</a></li>
+      <li id="ref17"><a href="https://www.getmonetizely.com/articles/how-do-manufacturers-price-ai-predictive-maintenance-solutions">getmonetizely.com — 예지보전 AI 과금 구조</a></li>
+      <li id="ref18"><a href="https://www.reuters.com/business/media-telecom/global-software-stocks-hit-by-anthropic-wake-up-call-ai-disruption-2026-02-04/">reuters.com — 소프트웨어주 1조 달러 셀오프</a> · <a href="https://www.wsj.com/finance/stocks/the-1-6-trillion-meltdown-that-swept-through-software-stocks-86c8b3a2">wsj.com — $1.6T Meltdown</a> (1.6조 달러는 약 1개월 누적치)</li>
+      <li id="ref19"><a href="https://www.businesswire.com/news/home/20260527647903/en/Salesforce-Delivers-Record-First-Quarter-Fiscal-2027-Results">businesswire — Salesforce Q1 FY27 사상 최대 실적</a> · <a href="https://stockanalysis.com/stocks/crm/">stockanalysis — CRM</a></li>
+      <li id="ref20"><a href="https://newsroom.accenture.com/news/2026/accenture-reports-third-quarter-fiscal-2026-results">accenture — Q3 FY26 실적·가이던스</a> · <a href="https://stockanalysis.com/stocks/EPAM/">EPAM</a> · <a href="https://stockanalysis.com/stocks/GLOB/">Globant</a></li>
+      <li id="ref21"><a href="https://stockanalysis.com/stocks/chgg/market-cap/">stockanalysis — Chegg 시가총액 추이</a></li>
+      <li id="ref22"><a href="https://cursor.com/blog/series-c">cursor.com — Series C ($500M ARR)</a> · <a href="https://techcrunch.com/2026/05/04/sierra-raises-950m-as-the-race-to-own-enterprise-ai-gets-serious/">techcrunch — Sierra $950M 조달</a></li>
+      <li id="ref23"><a href="https://n.news.naver.com/mnews/article/016/0002603992">한글과컴퓨터</a> · <a href="https://n.news.naver.com/mnews/article/421/0008871280">웹케시</a> · <a href="https://n.news.naver.com/mnews/article/030/0003427140">현대오토에버</a> · <a href="https://n.news.naver.com/mnews/article/031/0001026304">LG CNS</a></li>
+      <li id="ref24"><a href="https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence">gartner.com — $234B 에이전틱 AI 노출 전망</a></li>
+      <li id="ref25"><a href="https://www.nojitter.com/ai-automation/microsoft-365-copilot-hits-20-million-paid-seats">nojitter — Copilot 2,000만 좌석(4.4%)</a> · <a href="https://www.businessinsider.com/enterprise-ai-spending-grows-openai-leads-rbc-reveals-2026-6">businessinsider — RBC CIO 서베이</a> · <a href="https://seekingalpha.com/news/4546811-gartner-forecasts-108-it-spending-growth-in-2026-software-trimmed-to-147">seekingalpha — Gartner 2026 SW 지출 +14.7%</a></li>
+      <li id="ref26"><a href="https://carta.com/data/solo-founders-report/">carta — 솔로 파운더 비중 추이</a> · <a href="https://www.revenuecat.com/state-of-subscription-apps-2025/">revenuecat — 구독 앱 수익 분포</a> · <a href="https://www.forrester.com/blogs/beware-the-magical-two-person-1-billion-ai-driven-startup/">forrester — '1인 유니콘' 담론 반박</a> (상세 분석·검증 내역: Stage 1 문서 07)</li>
+      <li id="ref27"><a href="https://feinternational.com/blog/saas-metrics-how-to-value-saas-business/">feinternational — 창업자 분리 가능 구조 시 매각 멀티플 0.5~0.75배 상승(1인 의존 할인)</a></li>
+    </ol>
+  </section>
+
+  <footer class="colophon">
+    <span>문서 규약: 고객사 실명 미기재 (후보 계정은 별첨·구두 보고)</span>
+    <span>근거 분석: Stage 1 문서 01~05</span>
+    <span>v0.4 초안 — 가안 수치(투입 인력·가격)는 확정 협의 대상 · §3 시황은 2026-07-19 기준</span>
+  </footer>
+
+</div>
+</body>
+</html>

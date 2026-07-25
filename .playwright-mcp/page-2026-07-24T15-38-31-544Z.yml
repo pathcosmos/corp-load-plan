@@ -1,0 +1,18 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - link "Homepage" [ref=e6] [cursor=pointer]:
+      - /url: /?source=---top_nav_layout_nav-----------------------------------------
+      - img "Medium Logo" [ref=e7]
+    - combobox "search" [ref=e14]
+  - button "Get the Medium app" [ref=e16] [cursor=pointer]:
+    - generic [ref=e20]: Get app
+  - link [ref=e23] [cursor=pointer]:
+    - /url: /m/signin?operation=register&redirect=https%3A%2F%2Fmedium.com%2Fnew-story&source=---top_nav_layout_nav-----------------------new_post_topnav------------------
+  - generic [ref=e29]:
+    - paragraph [ref=e30]:
+      - button "Sign up" [ref=e32]
+    - paragraph [ref=e34]:
+      - link "Sign in" [ref=e36] [cursor=pointer]:
+        - /url: /m/signin?operation=login&redirect=https%3A%2F%2Fmedium.com%2Fmyrealtrip-product%2F2025%25EB%2585%2584-%25EB%25A7%2588%25EC%259D%25B4%25EB%25A6%25AC%25EC%2596%25BC%25ED%258A%25B8%25EB%25A6%25BD%25EC%259D%2598-ai-%25EC%25A0%2584%25ED%2599%2598-%25EA%25B7%25B8-%25EA%25B3%25A0%25ED%2586%25B5%25EC%258A%25A4%25EB%259F%25BD%25EA%25B3%25A0%25EB%258F%2584-%25EC%25A7%259C%25EB%25A6%25BF%25ED%2596%2588%25EB%258D%2598-%25EA%25B8%25B0%25EB%25A1%259D-98f40c0eb4f1&source=post_page---top_nav_layout_nav-----------------------global_nav------------------
+  - button "user options menu" [ref=e41] [cursor=pointer]:
+    - img "Unknown user" [ref=e43]

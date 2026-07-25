@@ -34,7 +34,9 @@
       "Bash(sort -t' ' -k3 -n -u)",
       "Bash(awk *)",
       "Bash(echo \"exit:$?\")",
-      "Bash(echo \"grep-exit:$?\")"
+      "Bash(echo \"grep-exit:$?\")",
+      "WebFetch(domain:www.motir.go.kr)",
+      "Bash(git add *)"
     ]
   }
 }

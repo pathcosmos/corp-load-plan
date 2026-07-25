@@ -60,7 +60,7 @@
 - Palantir가 이 경로의 원형이다: FDE(전체 인력의 약 절반)가 현장에서 패턴을 발견하고, 그것이 Foundry·AIP 제품으로 흡수됐다 [17][19].
 - 국내 벤치마크 코오롱베니트는 '제조DX컨설팅팀'을 신설해 "제조 AX의 성패는 AI 기술이 아니라 현장 문제 정의와 운영 데이터 연결"이라며 문제 정의 역량을 상품화했다 [20].
 - 정부 재원도 이 형태에 실린다: 중기부 '스마트제조혁신 3.0'은 **SaaS 구독형 보급 + 전문가 사전·사후 컨설팅 결합**을 공식 지원 방식으로 명시했다 [21].
-- 과금 진화와도 정합: 성과 연동 계약 조항이 IT 서비스 업계에서 확산 중이라는 방향성 자체는 업계 보도로 뒷받침되나(재확인 결과 "대형 IT 서비스 계약의 60%·2026년까지·Gartner" 라는 구체 수치의 1차 출처는 확보하지 못함 — 인용 전 재확인 또는 삭제 필요) — 성과 책임을 질 수 있는 자만 살아남는 방향이라는 결론은 유지 [22].
+- 과금 진화와도 정합: 인원·시간 기반 과금이 AI 때문에 정당성을 잃고 산출물·성과 기반으로 옮겨가는 흐름이 실명 발언으로 확인된다 — NASSCOM 회장 Rajesh Nambiar "인원 기반 모델은 가치가 투입 노력에 비례한다고 가정하는데, AI는 그 전제 자체를 근본적으로 흔든다", CompTIA 산업조사 부사장 Seth Robinson "고객들은 이제 투입 원가가 떨어지고 있다는 것을 안다"[22]. 성과 책임을 질 수 있는 자만 살아남는 방향이라는 결론은 유지되며, 그 전환의 구체적 내용은 §4-1에서 다룬다. **정정(후속 수정 182)**: 초판이 인용했던 "대형 IT 서비스 계약의 60%가 2026년까지 성과 연동 조항을 포함(Gartner)"이라는 수치는 [22] 원문을 대조한 결과 **그 기사에 존재하지 않았다** — 삭제하고 위 실명 발언으로 대체했다.
 
 **평가 요약:**
 
@@ -71,6 +71,24 @@
 | 신뢰 토대 활용 | 간접적 | 직접적 | **직접적** (기존 계정 land-and-expand) |
 | 확장성·마진 | 높음 (성립하면) | 낮음 (인력 선형) | 중간→높음 (자산 축적에 비례) |
 | 주 리스크 | 안 팔리는 제품에 선투자 | 인력 선형성·마진 정체 | 자산화 규율 실패 시 대안 2로 퇴화 |
+
+### 4-1. 과금 모델의 전환 — 무엇을 팔고 무엇으로 값을 받는가
+
+> 후속 수정 183에서 신설. §4의 결론("자산이 충분히 쌓인 지점에서 구독형 제품으로 전환한다")에서 "구독형 전환"이라고만 적혀 있던 부분의 내용물을 채운다. **결론은 [04 §4](./04-target-and-value.md)가 이미 정한 지점(공정·자산 단위 과금 + 성과 연동은 측정이 명확한 유스케이스부터)과 같다** — 이 절의 역할은 그 결정을 다시 여는 것이 아니라 빠져 있던 근거를 공급하는 것이다.
+
+지금 이 회사의 과금은 두 갈래다 — **제품군을 구축해 주는 공수의 대가**와 **라이선스 비용**. 두 갈래 모두 지금 시장에서 값이 깎이고 있다는 것이 문제의 출발점이다.
+
+**(1) 공수 기반 과금은 AI 아래에서 자기 파괴적이다.** 같은 성과를 더 적은 인원·시간으로 낼 수 있게 되면 인원·시간을 세어 값을 받는 계약은 근거를 잃는다 — "같은 성과를 더 적은 자원으로 달성할 수 있게 되는 순간, 시간이나 인원을 기준으로 짜인 계약은 신뢰를 잃는다"[22]. 이 구조의 역설은 **잘하면 매출이 줄어든다**는 것이다. AI 도입에 성공할수록 청구할 공수가 사라지므로, 공수 기반 과금을 그대로 두는 것은 자사의 생산성 향상을 자사 매출 감소로 번역하는 장치를 유지하는 셈이다. 시장은 이 방향을 이미 가격에 반영했다 — 시간과금형 커스텀 개발사들의 디레이팅([06 §1](./06-market-shift-2026.md): EPAM 52주 -47%, Globant -62%, Cognizant PER 9.7배, 액센츄어 가이던스 소폭 하향에 하루 -18%)이 그것이다.
+
+**(2) 그런데 라이선스로 도망갈 수도 없다.** 같은 조사가 보여준 것은 **실적이 좋은 좌석 과금 SaaS도 나란히 디레이팅됐다**는 사실이다([06 §1] — 세일즈포스는 기록적 실적에도 고점 대비 -53.7%). 즉 "공수가 안 되면 라이선스로"라는 퇴로는 시장이 이미 막아 놓았다. 두 모델이 동시에 할인당하는 국면이라는 것이 전환을 미룰 수 없는 이유다.
+
+**(3) 매출 단위는 줄어드는 쪽, 원가 단위는 변동성이 커지는 쪽으로 갈라진다.** 우리가 쓰는 AI 도구의 과금이 좌석 기반에서 토큰 소비 기반으로 옮겨가고 있고, Gartner는 2028년경 AI 코딩 에이전트 지출이 개발자 평균 연봉을 넘어설 것으로 전망한다 — 이미 기술 리더의 약 1/4이 개발자당 월 $200~500을, 약 6%가 월 $2,000 이상을 토큰에 쓰고 있으며, 벤더들의 토큰 과금 산정 방식은 투명하지 않아 예측·통제가 어렵다[34]. **매출은 줄어드는 공수에 묶여 있고 원가는 예측이 어려운 소비량에 묶이는 미스매치**가 마진을 양쪽에서 조인다. 즉 과금 전환은 성장 전략이 아니라 **마진 방어**의 문제다. (원가 쪽 실제 수치는 이 문서의 소관이 아니다 — [90 경영 브리프](./90-exec-brief.md)의 가안 수치 확정과 형제 디렉터리 `advanced-corp-agent-system/10-ai-tooling-and-subscription-plan.md`의 구독 economics에서 다룬다.)
+
+**(4) 그러면 성과 기반으로 바로 갈 수 있는가 — 못 간다. 그리고 그 이유가 우리 상품이다.** 성과 연동의 장애물로 지목되는 것은 벤더의 의지가 아니라 **고객이 기대 편익을 스스로 계산하지 못한다는 것**이고, 고객은 성과를 사전에 정의하는 대신 "역량을 사는" 데 익숙하다[22]. 이는 [13 §4](./13-three-pitfalls.md)가 확인한 "고객이 어떤 고도화를 원할지 고객 자신도 모른다"와 같은 진단이다. **성과 기반 과금의 전제 조건이 곧 [04 §2](./04-target-and-value.md)의 "문제 정의" 부가가치다** — 성과를 정의할 수 있게 만드는 일을 우리가 하지 않으면 성과 기반 계약 자체가 성립하지 않는다. 과금 전환과 노하우 판매는 별개 과제가 아니라 같은 과제의 앞뒤다.
+
+**착지점.** 위 네 가지를 종합하면 현실적인 과금 단위는 좌석도 순수 성과도 아니라 **고객이 이미 세고 있는 단위**다 — 공정·설비·자산 단위의 월 과금(재학습 포함), 그리고 성과 연동은 다운타임·불량률처럼 판정 기준이 이미 현장에 있는 유스케이스부터 실험한다. 이것이 [04 §4]의 3단 구조(① 진단 → ② 동반 구축 → ③ 운영 구독)가 이미 도달해 있던 결론이며, 이 절은 그 선택이 왜 유일하게 남는 선택인지를 채운 것이다. 전환의 순서도 3단 구조가 그대로 답이다 — 기존 라이선스·공수 계약을 한 번에 갈아치우는 것이 아니라, 신규 AI 과제를 3단 구조로 받으면서 구독 비중을 늘려 가고, 기존 제품군은 [11 §5](./11-customer-and-portfolio-expansion.md)의 기능 프로파일링을 거쳐 구독 단위로 쪼갤 수 있는 것부터 옮긴다.
+
+**한계**: ① 이 절의 진단은 실명 발언과 주가 실증에 기반하지만, **"전환한 IT 서비스 기업이 실제로 마진을 방어했다"는 실증은 확보하지 못했다** — 전환 실패 사례(과금 단위를 바꿨다가 되돌린 경우)는 오히려 확인된다([13 §4]의 Salesforce Agentforce 대화당 $2 → 7개월 만에 액션 단위 교체, MS 소비자 Copilot 단독 구독 → M365 번들 전환). 즉 방향은 강하게 지지되지만 **어떤 단위가 옳은지는 업계 전체가 학습 중**이다 ② 국내 중견 제조 고객이 구독 과금을 받아들일지는 별도 확인이 필요하다 — 한국 제조업의 비과금·자산 소유 선호는 [13 §1]이 확인한 폐쇄망 선호와 같은 뿌리일 가능성이 있고, 이는 §4-1의 가장 큰 실행 리스크다.
 
 ## 5. 가설 판정
 
@@ -110,7 +128,7 @@
 19. https://zdnet.co.kr/view/?no=20251104164059
 20. https://biz.heraldcorp.com/article/10740570
 21. https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1062738&parentSeq=1062738
-22. https://www.newsweek.com/ai-forcing-it-services-to-rethink-pricing-11865023
+22. https://www.newsweek.com/ai-forcing-it-services-to-rethink-pricing-11865023 (Adam Mills, Newsweek 2026-04-23 "AI Forcing IT Services to Rethink Pricing" — AI가 인원 기반 과금을 무너뜨리는 구조를 실명 4인으로 다룬 보도: Rajesh Nambiar(NASSCOM 회장) "A headcount-based model assumes that value scales with effort, but AI fundamentally challenges that premise", Abby Kearns(ActiveState CEO) "The model no longer reflects how value is created", Seth Robinson(CompTIA 산업조사 부사장) "Customers are now aware that the cost of inputs is dropping", Frank D'Souza(전 Cognizant CEO, 직접 인용은 없고 "논리적 진화"라는 평가만). 핵심 서술 "contracts built around hours or headcount lose credibility when the same outcomes can be achieved with fewer resources". 대안으로 산출물 기준(output-based)·성과 기준(outcome-based)을 제시하고, 장애물로 ①고객이 기대 편익을 내부적으로 계산하지 못함 ②가동률 기반 매출·인력 배치에 의존하는 조직 관성 ③고객이 성과를 사전 정의하는 대신 "역량을 사는" 데 익숙함을 든다. **후속 수정 182에서 1차 원문 대조 — 초판이 이 출처에 붙였던 "Gartner 60%" 수치는 기사에 없음을 확인해 삭제.** 확인일 2026-07-25)
 23. https://www.retina-specialist.com/article/ai-for-dr-screening-where-are-we-in-2025
 24. https://artificialintelligenceact.eu/article/14/
 25. https://gdpr-info.eu/art-22-gdpr/
@@ -122,3 +140,4 @@
 31. https://blog.jetbrains.com/research/2026/04/which-ai-coding-tools-do-developers-actually-use-at-work/
 32. https://a16z.com/leaders-gainers-and-unexpected-winners-in-the-enterprise-ai-arms-race/ (a16z 2026-01 조사 1차 출처 — 재검증으로 확보, 이전 "1차 URL 미확보" 표기 해제)
 33. https://pmc.ncbi.nlm.nih.gov/articles/PMC11581731/ (Shah et al., JAMA Ophthalmology 2024 — DR AI 스크리닝 0.09% 수치의 정확한 출처)
+34. https://devops.com/ai-coding-costs-could-exceed-developer-salaries-gartner-warns/ (DevOps.com 2026-06-30, Gartner 리서치 전재 — "spending on AI coding agents is on track to surpass the average software developer's salary by 2028", 기술 리더의 약 1/4이 개발자당 월 $200~500을 AI 코딩 토큰에 지출, 약 6%가 월 $2,000 초과, 좌석 기반 라이선스 → 토큰 소비 기반 과금으로의 이동, "many vendors provide limited visibility into how token usage is measured or billed". **Gartner 원 보도자료(2026-06-24)는 403으로 접근 불가**해 2차 전재로 확인했고 Computer Weekly·The Register도 각각 403·404였다 — 이 워크스페이스의 기존 Gartner 인용([13] [27] 등)과 같은 제약. 검색 요약에 나온 "글로벌 개발자 평균 연봉 월 약 $2,000" 기준선은 **전재 기사 어디에도 없어 채택하지 않았다**(6% 수치는 그 기준선 없이도 성립). 확인일 2026-07-25)

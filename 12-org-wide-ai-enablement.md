@@ -62,6 +62,9 @@ AI 스케일에 성공한 기업은 동종 기업보다 전사 공통 AI 조직(
 
 부서·개인마다 도구가 달라도 한 사람의 발견이 전체 자산이 되려면(Wenger의 실천공동체(Community of Practice) 구조[17]) 기록 형식이 통일돼 있어야 한다 — [10]의 산출물 검수 체크리스트가 그 형식의 첫 항목이다.
 
+
+**관리 영역 밖의 사용을 드러내는 것도 방침 통일에 포함된다**(후속 수정 178 추가). 워크슬롭 원인 조사가 내놓은 처방 중 하나가 "그림자에 숨어 있는 AI 관행을 꺼내 공유하게 하기"다[37]. 금지로 대응하면 사용이 사라지지 않고 보이지 않는 곳으로 옮겨가며, 그 시점부터 산출물 품질도 데이터 유출 위험도 관리 대상 밖이 된다. 결정 3의 "도구는 통일하지 않는다"가 방치를 뜻하지 않는 이유가 여기 있다 — 통일하는 것은 도구가 아니라 **어디에 쓰는지가 드러나 있는 상태**다.
+
 ## 4. 결정 4 — 성패는 이미 보고 있는 숫자로 판단하고, 사용량을 목표로 삼지 않는다
 
 **측정의 첫 원칙**: "몇 명이 로그인했는가"가 아니라 "AI가 업무 흐름의 기본 경로가 됐는가"(맥킨지 — 88%가 쓰지만 EBIT 효과 보고는 39%)[18]. 일하는 방식을 재설계한 부서는 매출 목표 초과 달성 확률 2배(가트너)[19]. 국내 실증은 더 건조하다 — 통계청 기업활동조사(2017~2023, 상용근로자 50인 이상·자본금 3억 이상 대상 — 소기업 과소 대표) 패널 분석에서 **중소기업은 자체개발이든 구매든 조달 방식과 무관하게 AI 활용 성과가 관찰되지 않았다**(KIET)[20] (**confirmed** — 이 문서 전체의 조건부: 도구를 사는 결정만으로는 아무것도 보장되지 않으며, 네 가지 결정이 채우려는 것이 그 빈칸이다).
@@ -75,6 +78,9 @@ AI 스케일에 성공한 기업은 동종 기업보다 전사 공통 AI 조직(
 - 대칭 사례: incident.io(약 100~200명)는 같은 사용량 순위표를 초기 확산의 부트스트랩 신호로 써서 효과를 봤다[27] — 소규모·고신뢰 맥락의 진단 도구와 대규모·평가 결합 맥락의 목표 지표는 같은 장치라도 결과가 정반대다. 측정 인프라를 직접 만든 사례로는 iubenda(약 150~177명, 창업자 본인이 측정 플러그인 공개 — 단 +70% 수치는 자기 측정이고 LOC 계열 지표라는 방법론 비판이 병존)[28].
 
 **결론**: 사용량·사용률은 초기 확산 확인용 진단 신호로만 쓰고, 평가·보상과 결합하지 않는다.
+
+
+**읽는 법 한 가지 — 워크슬롭 불만의 증가를 도입 실패 지표로 읽지 않는다**(후속 수정 178 추가). 워크슬롭 연구진 자신이 그것을 "압박받는 조직이 보내는 신호이자 리더에게 중요한 정보"로 규정한다 — 조직 설계의 어디가 갈라져 있는지를 드러내기 때문이고, 받은 쪽이 개인의 게으름을 탓하는 것은 상황의 영향을 빼고 사람 탓을 하는 기본적 귀인 오류라는 것이다[37]. 여기에 이 문서의 추론을 하나 얹는다(외부 실증이 아님) — **불만이 제기된다는 것은 기준을 요구하는 목소리가 이미 조직 안에 생겼다는 뜻이고, 그 요구가 있는 조직이 [10 §3-1]의 배분 규율을 받아들이기 쉽다.** 더 나쁜 상태는 불만이 없는 상태다: 문제가 없어서가 아니라 산출물 품질을 아무도 확인하지 않거나, 사용이 회사가 보지 못하는 곳에서만 일어나 애초에 관찰되지 않는 경우이기 때문이다. 따라서 첫 분기의 관찰 대상은 "워크슬롭이 줄었는가"가 아니라 **"품질 문제가 제기되고 그것이 기록되는 경로가 생겼는가"**다.
 
 ## 5. 하지 않기로 한 것들
 
@@ -166,3 +172,4 @@ AI 스케일에 성공한 기업은 동종 기업보다 전사 공통 AI 조직(
 - [36] https://www.gov.uk/government/publications/microsoft-365-copilot-pilot-dbt-evaluation-report (영국 DBT M365 Copilot 파일럿 공식 평가(2025-08-28) — 일평균 활성 21%·자기주도 2h+만 유의·"시간 절약→생산성 향상 증거 못 찾음"(참가자 체감 절약 보고는 병존 — 증거 부재이지 효과 부재의 증거 아님)) · https://www.nber.org/papers/w32966 (NBER Bick·Blandin·Deming — 업무 매일 사용 9%, 절약은 고강도 소수 집중, 2026-07-25 확인)
 
 **초판 조사 기록 (2026-07-22 확인, 개정판 본문에서 강등·제외된 출처)**: 다음은 초판이 실행 규격의 근거로 썼으나, 성과 데이터 없는 벤더 실무 가이드이거나 미확인 수치라 개정판 본문에서 뺀 출처들이다. 조사 이력 보존을 위해 남긴다 — Dataiku 5단계 운영모델 https://www.dataiku.com/stories/blog/5-ai-operating-models-that-enable-scalable-success (벤더) · IBM IBV·두바이미래재단 ROI 36% https://www.intelligentcio.com/me/2025/07/15/caios-deliver-upto-36-higher-roi-on-enterprise-ai-ibm-dff-study/ · https://www.ibm.com/think/news/rise-chief-ai-officer (표본 미공개, plausible 처리였음) · articsledge "500인 미만 중앙집중형" https://www.articsledge.com/post/ai-center-of-excellence-coe (벤더) · aiassemblylines "가상 CoE 4~8명" https://aiassemblylines.com/post/ai-center-of-excellence (벤더) · aiassemblylines "챔피언 2.1배" https://aiassemblylines.com/post/ai-champions-program-enterprise-adoption (벤더, 방법론 비공개·미확인) · biztechmagazine 중소조직 유리론 https://biztechmagazine.com/article/2026/02/how-small-businesses-can-build-ai-centers-excellence (벤더) · GitHub 챔피언 활성화 가이드(자원 선발·주 30~60분·월간 체크인) https://github.com/resources/insights/activating-internal-ai-champions (벤더 실무 가이드 — 성과 검증 없음) · amitkoth 3단 구조·등대 팀 https://amitkoth.com/ai-champions-network-guide/ (개인 블로그) · infed 실천공동체 개관 https://infed.org/dir/welcome/jean-lave-etienne-wenger-and-communities-of-practice/ · QA 길드 적용 https://medium.com/@dneprokos/breaking-silos-with-qa-guilds-as-a-community-of-practice-9f4d85ebc6a4 (신생 관행·미검증) · 가트너 2026-04-16 데이터 투자 4배 https://www.gartner.com/en/newsroom/press-releases/2026-04-16-gartner-says-organizations-with-successful-ai-initiatives-invest-up-to-four-times-more-in-data-and-analytics-foundations (개정판 본문 미사용)
+- [37] https://hbr.org/2026/01/why-people-create-ai-workslop-and-how-to-stop-it (Kate Niederhoffer·Alexi Robichaux·Jeffrey T. Hancock, HBR 2026-01-16 — 워크슬롭 원인·처방 조사(미국 정규직 1,150명). 부제가 결론: "기술의 실패가 아니라 관리의 실패". 41%가 "구체적 지시나 맥락 없는 AI 사용 독려"를 보고, 53%가 부실 산출물 전송 인정, 원인은 과부하. 처방에 "그림자에 숨은 AI 관행 드러내 공유하기"·"전방 배치 AI 엔지니어" 포함(역량·통제감 보유자는 워크슬롭 생성 확률 절반, 팀 신뢰 시 61% 감소). 워크슬롭을 "압박받는 조직의 신호이자 리더에게 중요한 정보"로 재해석하고 개인 탓하기를 기본적 귀인 오류로 지적. **EBSCO 전문판 1차 대조, 확인일 2026-07-25**(후속 수정 178). BetterUp은 코칭 서비스 판매자로 처방의 이해관계 유의. 같은 출처가 story.html 8장 `r8-8`·10장 `r10-27`·6장 `r4-31`, 원문 10 [12]에 병렬 등재)

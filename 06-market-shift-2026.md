@@ -45,6 +45,20 @@
 - **인과 유의**: SaaS 성장률 중앙값은 AI 쇼크 전인 2021~2025년에 이미 30%→12%로 꺾여 있었다. AI는 폭락의 단독 원인이 아니라 촉매다 [24].
 - **회복 진행**: 7월 중순 기준 IGV는 4월 저점 대비 +24% 회복했고, 2월 하순 Anthropic-Slack·Intuit 제휴 발표에 SW주가 반등하는 등 서사가 "종말"에서 "공생"으로 이동하는 조짐도 있다 [25].
 
+### 3-1. 느린 이유의 해부 — 능력 곡선과 가치 실현 곡선의 비대칭
+
+> 후속 수정 173에서 백포트. 분석 원문은 [13 세 가지 함정 §2](./13-three-pitfalls.md)이며, 아래 [58]~[61]은 **이 문서 자체의 각주 번호 체계**다(13의 번호와 무관 — 13에서는 같은 근거가 [13]~[19]·[24]·[48][49]에 해당). [58]~[60]은 13 §2에서 이미 검증된 근거이고, **[61]은 같은 수정에서 새로 확보한 근거**(뒤처짐의 대가 — 로봇·AI 도입 격차의 기업 단위 실증)다. story.html 3장 각주 `r6-59`~`r6-62`·`r6-64`와 동일 출처.
+
+**능력 곡선은 가파르다.** AI가 50% 확률로 완수하는 과업의 인간 소요 시간은 2019년 이래 약 7개월마다 2배가 돼 왔고, 2024년 이후 가속 가능성까지 보고됐다(METR, NeurIPS 2025 채택 — 저자들이 외삽·외적 타당도 한계를 스스로 명시) [58]. **도입 속도도 역사상 가장 빠른 축이다** — 생성형 AI는 3년 만에 인구 53%가 도입해 PC·인터넷보다 빨랐고, 설문 조직의 88%가 도입했다(AI Index 2026) [59].
+
+**즉 "활용 곡선이 완만하다"는 진술은 도입률 기준으로는 성립하지 않는다.** 완만한 것은 도입이 아니라 **가치 실현·업무 재설계**다 — 88% 도입에 EBIT 효과 보고 39%라는 대비가 그것이고([12 결정 4]가 이미 인용), 모델 능력의 실제 범위는 써봐야 드러나며("능력 과잉(capabilities overhang)"), Microsoft CEO Nadella는 지식노동 에이전트 도입의 병목을 묻는 질문에 "진짜 문제는 변화관리 또는 프로세스 변화"라고 답했다(AI 판매자 발언임을 감안) [60].
+
+**"병목은 흡수다"라는 단정에는 반론을 병기한다** — 신뢰성 병목이 실명으로 존재한다. 같은 METR 측정에서 인간 4분 이하 과업의 성공률은 거의 100%이지만 4시간 초과 과업은 10% 미만이고, 80% 신뢰 기준 지평은 50% 기준의 1/4~1/6이다(2025-03 시점 — 같은 출처가 빠른 개선 추세도 함께 보고) [58]. CMU 시뮬레이션 회사 실험에서는 어떤 에이전트도 과업 과반을 완수하지 못했고, Karpathy는 "인지적으로 부족하고 아직 작동하지 않는다 — '에이전트의 해'가 아니라 에이전트의 10년"이라고 말했다 [60].
+
+**우리 전략에는 어느 쪽이든 유리하다**: 흡수가 병목이면 정착 노하우가 팔리고, 신뢰성이 병목이면 검증 노하우가 팔린다. 둘 다 병목이라는 사실 자체가 [03] 수정 가설의 논거를 강화한다.
+
+**뒤처짐의 대가 — 어디까지 확인됐는가.** 격차 바깥에 머무는 것의 대가는 앞선 기술 세대의 제조업 실증이 일부 알려준다. 스페인 제조업 27년 패널(1990~2016)에서 로봇을 도입한 기업은 4년 내 산출 +20~25%·노동비용 비중 -5~7%p·순고용 +10%를 기록한 반면, 미도입 기업에서는 상당한 고용 손실과 함께 미도입→도입 기업으로의 생산성 향상형 노동 재배치가 관측됐다(Economic Journal 2021) [61]. AI에서도 방향은 같다 — AI에 투자한 기업은 매출·고용·기업가치 성장이 높고 경로는 제품 혁신이며, 그 성장은 대기업에 집중되어 산업 집중도 상승과 연관된다(Journal of Financial Economics 2024) [61]. **단 이 둘로 "도태"를 말할 수는 없다** — 앞의 것은 로봇이라는 자본재 도입이고 뒤의 것은 성장 격차의 측정이며, AI 도입 지체가 실제 퇴출·폐업으로 이어졌다는 직접 실증은 확보되지 않았다. 현재 자료 세트에서 도태의 유일한 실증은 Chegg이고 그것은 B2C 한정이다([13 §4]).
+
 ## 4. 빈자리를 메우는 자들
 
 **개발도구 — 사상 최고 속도.** Cursor는 ARR 100만→5억 달러(2025.6 공식) 사상 최고 속도 SaaS로, 2025.11 기업가치 293억 달러, 2026년 연환산 30억~40억 달러(출처별 편차), Fortune 500의 64%가 고객이며, 2026.6 SpaceX가 600억 달러 인수 계약을 발표했다(Q3 종결 예정) [26]. Lovable은 직원 146명으로 연환산 5억 달러(2026.6), Replit은 ARR 280만→1.5억 달러를 기록했다 [27].
@@ -75,6 +89,8 @@
 - **전통 패키지 SW는 글로벌과 동일한 소진 패턴이다.** KOSPI 강세장에서 한글과컴퓨터·웹케시가 하락했다는 방향성은 확인되나, 정확한 하락폭("-31%"·"-76%")의 1차 출처는 재확인 결과 확보하지 못했다 — 다른 조사에서는 한컴 약 -30.65%(단, 2025년 영업이익은 -10%로 오히려 감소해 "역대 최대 실적"은 매출 기준일 가능성이 있음), 웹케시 52주 기준 약 -68.7%(다년 고점 대비로만 -76%대가 성립)로 나타나 완전히 다른 조건에서 도출된 수치일 수 있다 — 인용 전 재확인 필요 [51]. 더존비즈온은 AI 내재화로 2025년 매출 4,463억 원(+10.9%)·영업이익 1,277억 원(+45%)의 역대 최대 실적을 냈다(재확인 결과 "3분기 영업이익 +73%"는 분기 수치이고 연간 기준은 +45%임을 확인해 구분 표기). EQT의 인수 규모는 재확인 결과 지배지분 인수 약 1.3조 원 + 공개매수(주당 12만 원)로 확인되며, "총 3조 원 이상"이라는 기존 서술은 근거를 확보하지 못해 재확인 필요로 남긴다 — 상장시장 퇴장인 동시에 글로벌 PE가 ERP 자산 가치를 인정한 양면적 사례라는 결론 자체는 유지된다 [52].
 - **관문은 열렸고 핵심 고객층은 공백이다.** 삼성전자는 2026.6 OpenAI·Google·Anthropic 기업용을 동시 도입했고(OpenAI 기준 최대 규모 고객), Anthropic 서울사무소 개소와 함께 삼성SDS·LG 도입이 이어졌다 [53]. 그러나 국내 제조기업의 82.3%는 여전히 AI 미활용이며 대기업(49.2%) 대 중소기업(4.2%) 격차가 극심하다 [54] — 대기업 관문이 열릴수록, 도입을 대행할 공급자가 없는 중견·중소 제조의 공백이 선명해진다.
 - **리스크**: 7월 16일 코스피는 금리와 'AI 데이터센터 프로젝트 취소·지연' 보고서로 -6.37% 급락했다 [55]. AI 수혜 서사 자체가 거품론 국면에 있으므로, 이 문서의 증거를 쓸 때는 변동성 리스크를 반드시 병기한다.
+- **그 거품론의 실체 — Capex 회수 논쟁**(후속 수정 173에서 1차 확인해 추가). 논쟁의 기준점은 Sequoia David Cahn(2024-06-20)의 추정이다: Capex를 정당화하는 데 필요한 연 매출이 2023-09 추정의 $200B에서 $600B로 올라갔고, 실제 매출과의 갭은 $125B에서 $500B가 된다 — 단 산식은 "엔비디아 런레이트 매출 예상치 ×2(데이터센터 총원가) ×2(50% 매출총이익)"의 봉투 뒷면 계산이며 저자가 AI 투자자다 [56]. 그 위에서 **회의론과 옹호론이 실명으로 병립한다** — 회의론은 Dalio("버블 초기 단계", 단 터지는 계기는 현금 압박이라며 임박은 부정)와 Deutsche Bank(2025-09, AI capex가 미국을 침체 밖으로 붙들고 있으나 지출이 포물선형으로 계속 가속해야만 지탱되므로 지속 불가), 옹호론은 Powell(2025-10-29 FOMC 기자회견, "고평가된 기업들이 실제로 이익을 낸다 — 닷컴 때는 기업이라기보다 아이디어였다")과 Goldman(하이퍼스케일러의 제약은 현금흐름·재무여력이 아니라 공급 병목·투자자 수용도)이다 [57]. **주의 — 흔한 오분류**: Dimon은 회의론자가 아니다. "AI 자체는 실재한다", "AI를 버블로 볼 수는 없다, 그중 일부가 버블일 수는 있어도"라고 명시하며 우려를 자산가격 일반으로 한정했다(2025-10-14) [57]. Morgan Stanley는 버블 경고와 대규모 capex 전망을 동시에 내놓아 어느 쪽에도 세울 수 없다. 개별 은행의 금액 전망치는 자체 추정이므로 확정 수치로 인용하지 않는다.
+- **우리 전략에 주는 함의**: 이 논쟁의 결말은 우리가 통제할 수 없고, 우리 사업의 병목도 아니다. 공급 쪽 회수 여부와 무관하게 고객 쪽의 흡수 지체는 그대로 남고, 오히려 거품론 국면일수록 고객은 "큰 투자" 대신 "검증된 작은 범위"를 원한다 — 진단·동반 구축·운영 구독의 3단 구조가 그 요구에 맞는 형태라는 뜻이다([04 §4]).
 
 ## 7. 종합 — 우리 전략에 주는 함의
 
@@ -145,3 +161,9 @@
 53. https://www.hankookilbo.com/news/article/A2025111815050000007 (대한상의) · 삼성전자 3사 도입: 이데일리·한국경제 2026.06.22 보도 (1차 링크 재확인 필요)
 54. https://www.yna.co.kr/view/AKR20251118022800003
 55. https://n.news.naver.com/mnews/article/009/0005708633
+56. https://www.sequoiacap.com/article/ais-600b-question/ (Sequoia David Cahn 2024-06-20 — "AI's $200B question is now AI's $600B question", "The $125B hole is now going to become a $500B hole". 1차 원문 대조 완료, 확인일 2026-07-25. 산식은 엔비디아 런레이트 예상치 ×2 ×2의 봉투 뒷면 추정이며 AI 투자자 이해관계·2024년 중반 수치)
+57. https://finance.yahoo.com/news/ai-boom-early-bubble-phase-162430527.html (Dalio — AI 붐 "버블 초기 단계") · https://finance.yahoo.com/news/ai-boom-unsustainable-unless-tech-105907536.html (Deutsche Bank 2025-09 리서치 노트 — "포물선형" 지출 없이는 지속 불가. 같은 보도에 병기된 Bain & Co의 매출 부족 $800B 추정은 별개 기관 추정으로 별도 확인 대상) · https://www.cnbc.com/2025/10/29/powell-says-ai-different-from-dotcom-major-source-gdp-growth.html (Powell 2025-10-29 FOMC 기자회견) · https://www.fortune.com/2025/10/14/jamie-dimon-ai-bubble-territory-high-asset-prices-jpmorgan (Dimon 2025-10-14 Fortune MPW 서밋 — "AI itself is real", "You can't look at AI as a bubble") · https://www.goldmansachs.com/insights/articles/why-ai-companies-may-invest-more-than-500-billion-in-2026 (Goldman — 하이퍼스케일러 capex의 제약은 현금흐름이 아니라 공급 병목·투자자 수용도) (실명 스탠스 1차 확인, 확인일 2026-07-25 — 상세 판정은 [13 §2](./13-three-pitfalls.md))
+58. https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/ · https://arxiv.org/abs/2503.14499 (METR — AI가 50% 확률로 완수하는 과업의 인간 소요 시간이 2019년 이래 약 7개월마다 2배(2024년 이후 가속 가능성 명시, NeurIPS 2025 채택). 같은 자료의 신뢰도 절벽: 인간 4분 이하 과업 성공률 ~100% vs 4시간 초과 10% 미만, 80% 신뢰 기준 지평은 50% 기준의 1/4~1/6. 외삽·외적 타당도 한계를 저자 스스로 명시)
+59. https://hai.stanford.edu/ai-index/2026-ai-index-report (Stanford HAI AI Index 2026 — 생성형 AI 3년 만에 인구 53% 도입(PC·인터넷보다 빠름), 설문 조직 88% 도입(2025), SWE-bench Verified 1년 만에 60%→100% 부근·OSWorld 12%→약 66%(여전히 약 1/3 실패))
+60. https://jack-clark.net/2022/11/28/import-ai-310-alphazero-learned-chess-like-humans-learn-chess-capability-emergence-in-language-models-demoscene-ai/ · https://www.dwarkesh.com/p/satya-nadella · https://www.dwarkesh.com/p/andrej-karpathy · https://arxiv.org/abs/2412.14161 (capabilities overhang(Jack Clark, Anthropic 공동창업자 — 모델 판매자 이해관계 유의); Nadella 2025-02-19 — "The real issue is change management or process change", AGI 이정표는 "nonsensical benchmark hacking to me"(AI 판매자 발언 감안); 신뢰성 병목 반론 — Karpathy 2025-10-17 "They're cognitively lacking and it's just not working"·"decade of agents", CMU TheAgentCompany 어떤 에이전트도 과업 과반 미완수)
+61. https://www.ifo.de/en/cesifo/publications/2019/working-paper/robots-and-firms · https://ideas.repec.org/a/oup/econjl/v131y2021i638p2553-2584..html · https://ideas.repec.org/a/eee/jfinec/v151y2024ics0304405x2300185x.html (기술 도입 격차의 대가 — Koch·Manuylov·Smolka, The Economic Journal 131(638):2553–2584(2021), 스페인 제조업 패널 1990~2016: 도입 기업 산출 +20~25%(4년 내)·노동비용 비중 -5~7%p·순고용 +10%, 초록 결론부는 "미도입 기업의 상당한 고용 손실 + 미도입→도입 기업으로의 생산성 향상형 노동 재배치". 초록에는 exit·market share 표현이 없으나 워킹페이퍼 전문 대조로 본문에서 확인했다(후속 수정 178) — "significantly higher exit rates among non-adopters due to an increase in the industry's robot density"는 생존 확률 추정 결과이며, "forces the least productive firms to exit"도 본문 서술이다. Babina·Fedyk·He·Hodson, Journal of Financial Economics 151(C)(2024), 이력서 기반 기업별 AI 투자 측정: AI 투자 기업의 매출·고용·기업가치 성장이 높고 경로는 제품 혁신, 성장은 대기업 집중·산업 집중도 상승과 연관 — 퇴출은 측정 대상이 아님. 둘 다 초록 1차 확인, 확인일 2026-07-25)
